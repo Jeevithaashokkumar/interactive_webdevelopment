@@ -1,0 +1,9 @@
+.title {
+  color: #2563eb;
+  font-size: 40px;
+  text-align: center;
+  margin-top: 50px;
+}
+.title:hover {
+  color: #1e3a8a;
+}
